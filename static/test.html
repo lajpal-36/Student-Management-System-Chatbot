@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test</title>
+</head>
+<body>
+    <button onclick="testDirect()">Test Direct</button>
+    <button onclick="testAPI()">Test API</button>
+    <div id="result"></div>
+    
+    <script>
+    async function testDirect() {
+        try {
+            const response = await fetch('/test-direct');
+            const data = await response.json();
+            document.getElementById('result').innerHTML = 'Direct: ' + JSON.stringify(data);
+        } catch (error) {
+            document.getElementById('result').innerHTML = 'Direct Error: ' + error.message;
+        }
+    }
+    
+    async function testAPI() {
+        try {
+            const response = await fetch('/api/chat', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({query: 'How many students are in the database?'})
+            });
+            const data = await response.json();
+            document.getElementById('result').innerHTML = 'API: ' + JSON.stringify(data);
+        } catch (error) {
+            document.getElementById('result').innerHTML = 'API Error: ' + error.message;
+        }
+    }
+    </script>
+</body>
+</html>

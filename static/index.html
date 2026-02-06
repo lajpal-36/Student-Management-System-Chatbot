@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-graduation-cap"></i> Student Management System</h1>
+            <p>AI-powered student database management</p>
+        </header>
+
+        <div class="main-content">
+            <div class="chat-section">
+                <div class="chat-header">
+                    <i class="fas fa-robot"></i>
+                    <span>AI Assistant</span>
+                </div>
+                <div class="chat-messages" id="chatMessages"></div>
+                <div class="chat-input">
+                    <input type="text" id="messageInput" placeholder="Ask me to add, update, delete, or find students..." />
+                    <button id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+
+            <div class="quick-actions">
+                <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+                <div class="action-buttons">
+                    <button class="action-btn" data-action="add">
+                        <i class="fas fa-user-plus"></i>
+                        Add Student
+                    </button>
+                    <button class="action-btn" data-action="count">
+                        <i class="fas fa-users"></i>
+                        Student Count
+                    </button>
+                    <button class="action-btn" data-action="search">
+                        <i class="fas fa-search"></i>
+                        Find Student
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="examples">
+            <h3><i class="fas fa-lightbulb"></i> Example Commands</h3>
+            <div class="example-grid">
+                <div class="example-card" data-example="Add a student named John Doe with email john@email.com, department Computer Science, age 20">
+                    <i class="fas fa-plus-circle"></i>
+                    <span>Add Student</span>
+                </div>
+                <div class="example-card" data-example="How many students are in the database?">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Get Count</span>
+                </div>
+                <div class="example-card" data-example="Find student with email john@email.com">
+                    <i class="fas fa-user-search"></i>
+                    <span>Search by Email</span>
+                </div>
+                <div class="example-card" data-example="Update student with ID 1 to change department to Mathematics">
+                    <i class="fas fa-edit"></i>
+                    <span>Update Student</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

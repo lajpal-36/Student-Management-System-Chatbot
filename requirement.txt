@@ -1,0 +1,8 @@
+flask
+SQLALchemy
+Flask-SQLALchemy
+langchain
+langchain-core
+python-dotenv
+langchain-groq
+flask-cors
